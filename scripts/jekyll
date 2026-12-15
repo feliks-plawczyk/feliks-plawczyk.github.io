@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Lance Jekyll en local avec la rustine de compatibilité Ruby.
+# Usage : scripts/jekyll serve --source docs
+#         scripts/jekyll build --source docs --destination _site
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+RUBYOPT="-r$PWD/scripts/ruby_compat.rb ${RUBYOPT:-}" exec bundle exec jekyll "$@"

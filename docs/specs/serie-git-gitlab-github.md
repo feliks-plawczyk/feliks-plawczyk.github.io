@@ -34,7 +34,7 @@ Succès : chaque article se lit en moins de 10 minutes, les trois se renvoient l
 
 ## Critères de réussite
 
-- `script/jekyll build --source docs` passe et les trois pages existent.
+- `scripts/jekyll build --source docs` passe et les trois pages existent.
 - Chaque article fait moins de 1 300 mots (`wc -w`).
 - L'article 1 contient un tableau GitHub contre GitLab et une recommandation par profil.
 - L'article 2 cite ses sources.

@@ -15,7 +15,10 @@ Je cherche à écrire des articles de **vulgarisation** : simples, concrets et l
 - `docs/about/` : page « À propos ».
 - `docs/index.html` : accueil paginé (liste des articles), fourni par le thème.
 - `docs/_data/` : auteur (`author.json`) et liens sociaux (`social.json`).
+- `docs/specs/` et `docs/etudes/` : spécifications et études préparatoires des articles, non publiées.
 - `docs/_config.yml` : configuration Jekyll, navigation, et thème [Scriptor](https://github.com/JustGoodThemes/Scriptor-Jekyll-Theme) chargé via `remote_theme`, épinglé sur un commit.
+- `scripts/` : utilitaires du dépôt (lanceur Jekyll).
+- `scratch/` : fichiers personnels, ignorés par Git.
 
 Le site est publié depuis la branche `main`, dossier `/docs`.
 
@@ -23,7 +26,7 @@ Le site est publié depuis la branche `main`, dossier `/docs`.
 
 ```bash
 bundle install
-script/jekyll serve --source docs
+scripts/jekyll serve --source docs
 ```
 
 ## Contribuer

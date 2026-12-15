@@ -14,16 +14,27 @@ Prérequis : Ruby et Bundler.
 
 ```bash
 bundle install
-script/jekyll serve --source docs
+scripts/jekyll serve --source docs
 ```
 
 Le site est alors disponible sur <http://localhost:4000>. Vérifiez le rendu avant de pousser.
 
-`script/jekyll` lance Jekyll avec une rustine de compatibilité pour Ruby 3.2 et plus (`script/ruby_compat.rb`), nécessaire car `github-pages` repose sur une version ancienne de Liquid. `--source docs` indique que les pages et `_config.yml` sont dans `docs/`.
+`scripts/jekyll` lance Jekyll avec une rustine de compatibilité pour Ruby 3.2 et plus (`scripts/ruby_compat.rb`), nécessaire car `github-pages` repose sur une version ancienne de Liquid. `--source docs` indique que les pages et `_config.yml` sont dans `docs/`.
+
+## Organisation du dépôt
+
+- `docs/` : tout ce qui n'est pas du code, publié par GitHub Pages sauf les documents de travail.
+  - `docs/_posts/` : les articles, c'est-à-dire les livrables du blog.
+  - `docs/specs/` : les spécifications, écrites et validées avant de rédiger. Non publiées.
+  - `docs/etudes/` : les documents de réflexion intermédiaires, qui nourrissent une spec ou un article. Non publiés.
+- `scripts/` : les utilitaires propres à ce dépôt (le lanceur Jekyll).
+- `scratch/` : sources et exemples personnels, ignorés par Git. Ne jamais les commiter.
+
+`specs` et `etudes` sont exclus du site dans `docs/_config.yml` : un nouveau dossier de travail dans `docs/` doit y être ajouté.
 
 ## Processus pour un nouvel article
 
-1. **Spec.** Écrire `specs/article-<sujet>.md` avec le statut **brouillon** : objectif, public, hypothèses, plan, sources, limites et critères de réussite (notamment un nombre de mots maximal). Les autres fichiers de `specs/` servent de modèle.
+1. **Spec.** Écrire `docs/specs/article-<sujet>.md` avec le statut **brouillon** : objectif, public, hypothèses, plan, sources, limites et critères de réussite (notamment un nombre de mots maximal). Les autres fichiers de `docs/specs/` servent de modèle. Si le sujet demande des recherches (comparer des sources, vérifier une anecdote), les consigner d'abord dans une étude, `docs/etudes/<sujet>.md`, dont la spec s'inspire.
 2. **Validation.** Féliks valide la spec avant la rédaction.
 3. **Branche.** Créer une branche `feat/article-<sujet>` depuis `main` à jour.
 4. **Rédaction.** Écrire l'article en suivant les règles ci-dessous, puis vérifier les critères de réussite de la spec : build local, rendu, nombre de mots (`wc -w`), liens.
@@ -57,7 +68,7 @@ Le site est alors disponible sur <http://localhost:4000>. Vérifiez le rendu ava
 
 **Toujours :**
 
-- Vérifier que `script/jekyll build --source docs` passe et que la page s'affiche correctement avant de pousser.
+- Vérifier que `scripts/jekyll build --source docs` passe et que la page s'affiche correctement avant de pousser.
 - Faire `git pull` avant de commiter.
 - Sourcer chaque chiffre, chaque date, chaque citation et chaque anecdote présentée comme un fait.
 - Vérifier soi-même une source avant de la citer, y compris quand le texte vient d'ailleurs.

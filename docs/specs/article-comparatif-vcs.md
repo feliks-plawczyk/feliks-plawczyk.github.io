@@ -29,7 +29,7 @@ Publier un article de blog qui compare rapidement les systèmes de contrôle de 
 
 ## Limites
 
-- Toujours : vérifier que `script/jekyll build --source docs` passe et que l'article apparaît sur l'accueil.
+- Toujours : vérifier que `scripts/jekyll build --source docs` passe et que l'article apparaît sur l'accueil.
 - Jamais : inventer une expérience, un chiffre ou une date non sourcés.
 
 ## Critères de réussite
