@@ -23,6 +23,8 @@ Le site est alors disponible sur <http://localhost:4000>. Vérifiez le rendu ava
 
 ## Organisation du dépôt
 
+Le dépôt suit la structure décrite dans l'article [Specs, études, livrables : comment je range chacun de mes projets](https://feliks-plawczyk.github.io/specs-etudes-livrables).
+
 - `docs/` : tout ce qui n'est pas du code, publié par GitHub Pages sauf les documents de travail.
   - `docs/_posts/` : les articles, c'est-à-dire les livrables du blog.
   - `docs/specs/` : les spécifications, écrites et validées avant de rédiger. Non publiées.
@@ -86,6 +88,7 @@ Le site est alors disponible sur <http://localhost:4000>. Vérifiez le rendu ava
 - Donner un détail sur un client ou une mission.
 - Publier des coordonnées personnelles ou une information que Féliks n'a pas validée pour le public.
 - Casser `/compte-gouttes/privacy/`, dont l'URL est déclarée dans les stores d'applications.
+- Commiter le contenu de `scratch/`, ou copier un de ses fichiers ailleurs dans le dépôt.
 
 ## Commits
 
