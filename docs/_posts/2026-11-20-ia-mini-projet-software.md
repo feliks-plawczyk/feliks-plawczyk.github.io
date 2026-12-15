@@ -22,7 +22,7 @@ Je réutilise ce cadre tel quel. Une tâche IA, même petite, passe par cinq ét
 4. **Tester ou vérifier.** Pour du code, ce sont des tests. Pour un texte ou un document, c'est une relecture contre la spec : chaque critère de réussite est-il respecté, chaque source est-elle réelle ? L'étape se fait avant d'accepter le résultat.
 5. **Sauvegarder.** Spec, plan et résultat sont versionnés avec Git, puis poussés sur GitHub ou GitLab. C'est ce qui rend les quatre étapes précédentes annulables, relisibles et partageables, comme expliqué dans [Pourquoi Git devient incontournable à l'ère de l'IA]({{ site.baseurl }}/git-et-ia).
 
-Ce blog suit exactement ce chemin : chaque article a sa spec dans le dossier `specs/`, puis un texte, puis une vérification, puis un commit.
+Ce blog suit exactement ce chemin : chaque article a sa spec dans le dossier `docs/specs/`, puis un texte, puis une vérification, puis un commit. J'explique où je range ces specs, et le reste, dans [Specs, études, livrables : comment je range chacun de mes projets](/specs-etudes-livrables).
 
 ## Le fichier de reprise : capitaliser entre deux sessions
 
