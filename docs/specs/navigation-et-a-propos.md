@@ -43,10 +43,10 @@ Ce qui change :
 bundle install
 
 # Prévisualiser en local (http://localhost:4000)
-script/jekyll serve --source docs
+scripts/jekyll serve --source docs
 
 # Construire sans servir, pour détecter les erreurs Liquid ou SCSS
-script/jekyll build --source docs --destination _site
+scripts/jekyll build --source docs --destination _site
 
 # Vérifier le site publié, une fois poussé
 curl -s -o /dev/null -w '%{http_code}\n' https://feliks-plawczyk.github.io/about/
@@ -69,7 +69,7 @@ docs/
 specs/                     → ce dossier, non publié car hors de docs/
 ```
 
-Le dossier `specs/` est à la racine et non dans `docs/`, pour ne pas être publié.
+Le dossier `specs/` est à la racine et non dans `docs/`, pour ne pas être publié. (Depuis, il a été déplacé dans `docs/specs/` et exclu du site dans `_config.yml`.)
 
 ## Style de code
 

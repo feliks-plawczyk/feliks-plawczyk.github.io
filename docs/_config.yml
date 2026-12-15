@@ -39,6 +39,11 @@ paginate_path: '/page:num/'
 include:
   - _images
 
+# Documents de travail rangés dans docs/ mais non publiés sur le site.
+exclude:
+  - specs
+  - etudes
+
 markdown: kramdown
 sass:
   style: compressed
