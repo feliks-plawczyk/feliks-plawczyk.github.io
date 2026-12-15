@@ -1,6 +1,6 @@
 # Spec : article « Specs, études, livrables : comment je range chacun de mes projets »
 
-Statut : **brouillon** (à valider par Féliks).
+Statut : **validée** (confirmée par Féliks).
 
 ## Objectif
 
